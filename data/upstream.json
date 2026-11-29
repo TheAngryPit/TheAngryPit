@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-11-29T13:47:24.650Z",
-  "total": 85,
-  "authoredMerged": 257,
-  "direct": 65,
-  "credited": 20,
+  "retrievedAt": "2026-11-29T20:28:10.721Z",
+  "total": 89,
+  "authoredMerged": 259,
+  "direct": 66,
+  "credited": 23,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 48
+      "count": 52
     },
     {
       "repo": "openclaw/openclaw-windows-node",
@@ -77,6 +77,34 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/203245",
+      "mergedAt": "2026-11-29T16:15:39Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/189089",
+      "mergedAt": "2026-11-29T15:55:40Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/189600",
+      "mergedAt": "2026-11-29T15:55:09Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/206642",
+      "mergedAt": "2026-11-29T15:51:22Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/197676",
