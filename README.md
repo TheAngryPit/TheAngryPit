@@ -75,7 +75,7 @@ Working with agents lets me bring ideas to life that I previously lacked the mea
 <!-- PROFILE-DATA:START -->
 - **Calendar — last six months:** 13,661 publicly displayed contributions · 29 May 2026–29 November 2026 (185 days).
 - **Public search counts (all-time):** 348 public pull requests opened · 121 distinct public PRs ever reviewed · 158 public issues opened; retrieved 29 November 2026 UTC.
-- **Public upstream work merged:** 85 PRs across 17 repositories · 65 opened by me and 20 with credit for work on the PR, including work I directed through RoboClaw. [PRs and attribution](data/upstream.json) · verified 29 November 2026 UTC.
+- **Public upstream work merged:** 85 PRs across 17 repositories · 65 opened by me and 20 with credit for work on the PR, including work I directed through RoboClaw for the OpenClaw Foundation. [PRs and attribution](data/upstream.json) · verified 29 November 2026 UTC.
 - The calendar shows a rolling six-month window from GitHub’s displayed activity, which may include privacy-obscured contributions; it is not a public-only total. Search counts use a different period.
 <!-- PROFILE-DATA:END -->
 

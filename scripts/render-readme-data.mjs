@@ -34,7 +34,7 @@ export function readmeDataBlock({ contributions, metrics, upstream }) {
   return [
     `- **Calendar — last six months:** ${total} publicly displayed contributions · ${formatDate(contributions.from)}–${formatDate(contributions.to)} (${count.format(contributions.days.length)} days).`,
     `- **Public search counts (all-time):** ${metricSummary}; retrieved ${formatRetrievedAt(metrics.retrievedAt)} UTC.`,
-    ...(upstream ? [`- **Public upstream work merged:** ${count.format(upstream.total)} PRs across ${upstream.repositories.length} repositories · ${upstream.direct} opened by me and ${upstream.credited} with credit for work on the PR, including work I directed through RoboClaw. [PRs and attribution](data/upstream.json) · verified ${formatRetrievedAt(upstream.retrievedAt)} UTC.`] : []),
+    ...(upstream ? [`- **Public upstream work merged:** ${count.format(upstream.total)} PRs across ${upstream.repositories.length} repositories · ${upstream.direct} opened by me and ${upstream.credited} with credit for work on the PR, including work I directed through RoboClaw for the OpenClaw Foundation. [PRs and attribution](data/upstream.json) · verified ${formatRetrievedAt(upstream.retrievedAt)} UTC.`] : []),
     '- The calendar shows a rolling six-month window from GitHub’s displayed activity, which may include privacy-obscured contributions; it is not a public-only total. Search counts use a different period.',
   ].join('\n');
 }
