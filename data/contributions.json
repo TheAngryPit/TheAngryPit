@@ -2,47 +2,12 @@
   "schemaVersion": 1,
   "username": "TheAngryPit",
   "source": "https://github.com/users/TheAngryPit/contributions",
-  "retrievedAt": "2026-11-28T19:57:40.905Z",
+  "retrievedAt": "2026-11-29T07:20:10.011Z",
   "scope": "Publicly displayed GitHub contribution calendar; no private repository access",
-  "from": "2025-11-23",
-  "to": "2026-11-28",
-  "total": 13846,
+  "from": "2025-11-30",
+  "to": "2026-11-29",
+  "total": 13857,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1860,8 +1825,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 1465,
+      "count": 1469,
       "level": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 7,
+      "level": 1
     }
   ]
 }
