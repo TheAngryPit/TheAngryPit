@@ -26,7 +26,7 @@ function metricLabel(metric) {
   return 'public issues opened';
 }
 
-export function readmeDataBlock({ contributions, metrics }) {
+export function readmeDataBlock({ contributions, metrics, upstream }) {
   contributions = sixMonthCalendar(contributions);
   const total = new Intl.NumberFormat('en-US').format(contributions.total);
   const count = new Intl.NumberFormat('en-US');
@@ -34,6 +34,7 @@ export function readmeDataBlock({ contributions, metrics }) {
   return [
     `- **Calendar — last six months:** ${total} publicly displayed contributions · ${formatDate(contributions.from)}–${formatDate(contributions.to)} (${count.format(contributions.days.length)} days).`,
     `- **Public search counts (all-time):** ${metricSummary}; retrieved ${formatRetrievedAt(metrics.retrievedAt)} UTC.`,
+    ...(upstream ? [`- **Public upstream work merged:** ${count.format(upstream.total)} PRs across ${upstream.repositories.length} repositories · ${upstream.direct} opened by me and ${upstream.credited} with credit for work on the PR, including work I directed through RoboClaw. [PRs and attribution](data/upstream.json) · verified ${formatRetrievedAt(upstream.retrievedAt)} UTC.`] : []),
     '- The calendar shows a rolling six-month window from GitHub’s displayed activity, which may include privacy-obscured contributions; it is not a public-only total. Search counts use a different period.',
   ].join('\n');
 }
@@ -65,9 +66,11 @@ function replaceBlock(source, startMarker, endMarker, rendered, label) {
 
 export async function renderReadmeData(readmePath = README) {
   const { contributions, metrics } = await loadProfileData();
+  const upstream = JSON.parse(await readFile(new URL('../data/upstream.json', import.meta.url), 'utf8')
+    .catch(error => { if (error.code === 'ENOENT') return 'null'; throw error; }));
   const current = await readFile(readmePath, 'utf8');
   let updated = current;
-  updated = replaceBlock(updated, DATA_START, DATA_END, readmeDataBlock({ contributions, metrics }), 'PROFILE-DATA');
+  updated = replaceBlock(updated, DATA_START, DATA_END, readmeDataBlock({ contributions, metrics, upstream }), 'PROFILE-DATA');
   updated = replaceBlock(updated, SOURCES_START, SOURCES_END, readmeSourcesBlock({ contributions, metrics }), 'PROFILE-SOURCES');
   if (updated !== current) await writeFile(readmePath, updated, 'utf8');
   return updated;

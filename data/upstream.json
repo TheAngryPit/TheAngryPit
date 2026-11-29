@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "username": "TheAngryPit",
+  "retrievedAt": "2026-11-29T13:45:42.619Z",
+  "total": 85,
+  "authoredMerged": 257,
+  "direct": 65,
+  "credited": 20,
+  "repositories": [
+    {
+      "repo": "openclaw/openclaw",
+      "count": 48
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "count": 7
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "count": 6
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "count": 5
+    },
+    {
+      "repo": "openclaw/ocm",
+      "count": 4
+    },
+    {
+      "repo": "openclaw/acpx",
+      "count": 2
+    },
+    {
+      "repo": "steipete/birdclaw",
+      "count": 2
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "count": 2
+    },
+    {
+      "repo": "fuller-stack-dev/openclaw-pstack",
+      "count": 1
+    },
+    {
+      "repo": "Neywa-Labs/mlx-audio",
+      "count": 1
+    },
+    {
+      "repo": "Neywa-Labs/mlx-vlm",
+      "count": 1
+    },
+    {
+      "repo": "Neywa-Labs/nativ",
+      "count": 1
+    },
+    {
+      "repo": "openclaw/agent-skills",
+      "count": 1
+    },
+    {
+      "repo": "openclaw/crabbox",
+      "count": 1
+    },
+    {
+      "repo": "openclaw/gogcli",
+      "count": 1
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "count": 1
+    },
+    {
+      "repo": "vincentkoc/agentrinse",
+      "count": 1
+    }
+  ],
+  "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/197676",
+      "mergedAt": "2026-11-28T19:16:42Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/196833",
+      "mergedAt": "2026-11-28T18:44:39Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/203237",
+      "mergedAt": "2026-11-28T09:19:33Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/205428",
+      "mergedAt": "2026-11-28T08:29:09Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/206615",
+      "mergedAt": "2026-11-28T02:43:36Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/205382",
+      "mergedAt": "2026-11-27T23:09:07Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/crabbox",
+      "url": "https://github.com/openclaw/crabbox/pull/3229",
+      "mergedAt": "2026-11-27T22:26:10Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/206695",
+      "mergedAt": "2026-11-27T22:14:18Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/206620",
+      "mergedAt": "2026-11-27T21:59:42Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/204068",
+      "mergedAt": "2026-11-27T21:35:27Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/205401",
+      "mergedAt": "2026-11-26T02:37:19Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/195179",
+      "mergedAt": "2026-11-25T19:02:20Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/204071",
+      "mergedAt": "2026-11-24T13:02:14Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1339",
+      "mergedAt": "2026-11-24T05:40:40Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1338",
+      "mergedAt": "2026-11-22T17:13:30Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1223",
+      "mergedAt": "2026-11-22T06:37:13Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1286",
+      "mergedAt": "2026-11-22T06:36:38Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "steipete/birdclaw",
+      "url": "https://github.com/steipete/birdclaw/pull/270",
+      "mergedAt": "2026-11-21T01:50:09Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/202626",
+      "mergedAt": "2026-11-21T00:30:29Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "fuller-stack-dev/openclaw-pstack",
+      "url": "https://github.com/fuller-stack-dev/openclaw-pstack/pull/5",
+      "mergedAt": "2026-11-12T21:30:00Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/184801",
+      "mergedAt": "2026-11-08T13:50:42Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "steipete/birdclaw",
+      "url": "https://github.com/steipete/birdclaw/pull/252",
+      "mergedAt": "2026-11-05T21:11:23Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/gogcli",
+      "url": "https://github.com/openclaw/gogcli/pull/1278",
+      "mergedAt": "2026-11-05T18:26:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/167880",
+      "mergedAt": "2026-11-05T07:25:18Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/128175",
+      "mergedAt": "2026-11-05T03:14:01Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/186057",
+      "mergedAt": "2026-11-04T23:54:14Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/158051",
+      "mergedAt": "2026-11-04T23:21:01Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1276",
+      "mergedAt": "2026-11-02T21:38:59Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/179799",
+      "mergedAt": "2026-10-31T21:50:22Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/189679",
+      "mergedAt": "2026-10-31T20:17:37Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code/pull/26480",
+      "mergedAt": "2026-10-30T21:20:08Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/agentrinse",
+      "url": "https://github.com/vincentkoc/agentrinse/pull/59",
+      "mergedAt": "2026-10-27T15:07:50Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/181680",
+      "mergedAt": "2026-10-27T00:23:53Z",
+      "author": "roboclaw-bot",
+      "credit": "explicit-contribution"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/182625",
+      "mergedAt": "2026-10-26T22:10:01Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/180723",
+      "mergedAt": "2026-10-25T08:36:42Z",
+      "author": "roboclaw-bot",
+      "credit": "explicit-contribution"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/181079",
+      "mergedAt": "2026-10-23T21:44:45Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/171870",
+      "mergedAt": "2026-10-23T13:33:11Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/167429",
+      "mergedAt": "2026-10-23T13:28:45Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/181038",
+      "mergedAt": "2026-10-22T23:51:32Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/164593",
+      "mergedAt": "2026-10-22T13:37:21Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Neywa-Labs/mlx-vlm",
+      "url": "https://github.com/Neywa-Labs/mlx-vlm/pull/2167",
+      "mergedAt": "2026-10-21T19:07:58Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/ocm",
+      "url": "https://github.com/openclaw/ocm/pull/150",
+      "mergedAt": "2026-10-21T04:24:01Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/99193",
+      "mergedAt": "2026-10-14T16:59:41Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/169843",
+      "mergedAt": "2026-10-12T20:25:54Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "url": "https://github.com/Martian-Engineering/lossless-claw/pull/1211",
+      "mergedAt": "2026-09-28T21:52:12Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/ocm",
+      "url": "https://github.com/openclaw/ocm/pull/149",
+      "mergedAt": "2026-09-16T03:52:24Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/145300",
+      "mergedAt": "2026-09-11T23:48:20Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/144367",
+      "mergedAt": "2026-09-10T23:24:07Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/142248",
+      "mergedAt": "2026-09-09T00:37:22Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/136545",
+      "mergedAt": "2026-09-08T22:48:52Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Neywa-Labs/mlx-audio",
+      "url": "https://github.com/Neywa-Labs/mlx-audio/pull/945",
+      "mergedAt": "2026-09-07T20:22:13Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/139288",
+      "mergedAt": "2026-09-07T18:40:44Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/139289",
+      "mergedAt": "2026-09-05T23:42:00Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/136669",
+      "mergedAt": "2026-09-03T07:31:34Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/134333",
+      "mergedAt": "2026-09-02T09:42:44Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/ocm",
+      "url": "https://github.com/openclaw/ocm/pull/122",
+      "mergedAt": "2026-08-31T20:42:44Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/ocm",
+      "url": "https://github.com/openclaw/ocm/pull/119",
+      "mergedAt": "2026-08-31T19:35:38Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/124195",
+      "mergedAt": "2026-08-28T23:35:54Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/128176",
+      "mergedAt": "2026-08-28T16:41:31Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/1208",
+      "mergedAt": "2026-08-27T19:09:20Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/1231",
+      "mergedAt": "2026-08-26T01:45:38Z",
+      "author": "shanselman",
+      "credit": "explicit-contribution"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/1111",
+      "mergedAt": "2026-08-25T18:36:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/128628",
+      "mergedAt": "2026-08-25T09:02:35Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/128177",
+      "mergedAt": "2026-08-25T08:27:35Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/126811",
+      "mergedAt": "2026-08-24T23:24:28Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/125883",
+      "mergedAt": "2026-08-19T21:42:34Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/123376",
+      "mergedAt": "2026-08-18T05:08:18Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "Neywa-Labs/nativ",
+      "url": "https://github.com/Neywa-Labs/nativ/pull/302",
+      "mergedAt": "2026-08-14T01:28:16Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/122051",
+      "mergedAt": "2026-08-12T19:38:14Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight/pull/3364",
+      "mergedAt": "2026-08-12T04:45:18Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight/pull/3342",
+      "mergedAt": "2026-08-10T15:19:51Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/111956",
+      "mergedAt": "2026-07-25T09:20:28Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/acpx",
+      "url": "https://github.com/openclaw/acpx/pull/465",
+      "mergedAt": "2026-07-22T06:16:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/103993",
+      "mergedAt": "2026-07-13T13:08:29Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/acpx",
+      "url": "https://github.com/openclaw/acpx/pull/426",
+      "mergedAt": "2026-07-04T19:08:18Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/agent-skills",
+      "url": "https://github.com/openclaw/agent-skills/pull/37",
+      "mergedAt": "2026-06-30T23:43:02Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design/pull/4230",
+      "mergedAt": "2026-06-29T04:21:02Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/787",
+      "mergedAt": "2026-06-26T13:06:09Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/786",
+      "mergedAt": "2026-06-25T21:52:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/822",
+      "mergedAt": "2026-06-25T17:29:16Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/785",
+      "mergedAt": "2026-06-21T06:01:10Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design/pull/4471",
+      "mergedAt": "2026-06-17T12:42:05Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design/pull/3993",
+      "mergedAt": "2026-06-17T06:30:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design/pull/4156",
+      "mergedAt": "2026-06-13T17:00:38Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design/pull/4006",
+      "mergedAt": "2026-06-11T12:26:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    }
+  ]
+}
