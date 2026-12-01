@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-11-30T08:11:22.536Z",
-  "total": 90,
-  "authoredMerged": 259,
-  "direct": 66,
+  "retrievedAt": "2026-12-01T01:56:01.316Z",
+  "total": 91,
+  "authoredMerged": 260,
+  "direct": 67,
   "credited": 24,
   "repositories": [
     {
@@ -29,6 +29,10 @@
     },
     {
       "repo": "openclaw/acpx",
+      "count": 2
+    },
+    {
+      "repo": "openclaw/crabbox",
       "count": 2
     },
     {
@@ -60,10 +64,6 @@
       "count": 1
     },
     {
-      "repo": "openclaw/crabbox",
-      "count": 1
-    },
-    {
       "repo": "openclaw/gogcli",
       "count": 1
     },
@@ -77,6 +77,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/crabbox",
+      "url": "https://github.com/openclaw/crabbox/pull/3226",
+      "mergedAt": "2026-11-30T22:07:09Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/197807",
