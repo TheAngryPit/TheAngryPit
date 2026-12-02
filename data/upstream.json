@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-01T01:56:01.316Z",
-  "total": 91,
-  "authoredMerged": 260,
-  "direct": 67,
+  "retrievedAt": "2026-12-02T02:16:10.595Z",
+  "total": 96,
+  "authoredMerged": 265,
+  "direct": 72,
   "credited": 24,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 53
+      "count": 57
     },
     {
       "repo": "openclaw/openclaw-windows-node",
-      "count": 7
+      "count": 8
     },
     {
       "repo": "Martian-Engineering/lossless-claw",
@@ -28,6 +28,10 @@
       "count": 4
     },
     {
+      "repo": "hindsightai/hindsight",
+      "count": 2
+    },
+    {
       "repo": "openclaw/acpx",
       "count": 2
     },
@@ -37,10 +41,6 @@
     },
     {
       "repo": "steipete/birdclaw",
-      "count": 2
-    },
-    {
-      "repo": "vectorize-io/hindsight",
       "count": 2
     },
     {
@@ -77,6 +77,41 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/1989",
+      "mergedAt": "2026-12-01T13:47:58Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/163765",
+      "mergedAt": "2026-12-01T13:47:32Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/195876",
+      "mergedAt": "2026-12-01T12:23:57Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/197197",
+      "mergedAt": "2026-12-01T11:50:09Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/195859",
+      "mergedAt": "2026-12-01T10:23:56Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/crabbox",
       "url": "https://github.com/openclaw/crabbox/pull/3226",
@@ -603,15 +638,15 @@
       "credit": "authored"
     },
     {
-      "repo": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight/pull/3364",
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight/pull/3364",
       "mergedAt": "2026-08-12T04:45:18Z",
       "author": "TheAngryPit",
       "credit": "authored"
     },
     {
-      "repo": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight/pull/3342",
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight/pull/3342",
       "mergedAt": "2026-08-10T15:19:51Z",
       "author": "TheAngryPit",
       "credit": "authored"
