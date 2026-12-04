@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-03T07:08:51.753Z",
-  "total": 98,
-  "authoredMerged": 267,
-  "direct": 74,
-  "credited": 24,
+  "retrievedAt": "2026-12-04T07:52:28.087Z",
+  "total": 101,
+  "authoredMerged": 271,
+  "direct": 76,
+  "credited": 25,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 58
+      "count": 60
     },
     {
       "repo": "openclaw/openclaw-windows-node",
-      "count": 8
+      "count": 9
     },
     {
       "repo": "Martian-Engineering/lossless-claw",
@@ -77,6 +77,27 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/206083",
+      "mergedAt": "2026-12-03T20:44:03Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/211413",
+      "mergedAt": "2026-12-03T12:11:01Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/2455",
+      "mergedAt": "2026-12-03T11:25:23Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "vincentkoc/agentrinse",
       "url": "https://github.com/vincentkoc/agentrinse/pull/148",
