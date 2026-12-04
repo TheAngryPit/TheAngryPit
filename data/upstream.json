@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-04T07:52:28.087Z",
-  "total": 101,
-  "authoredMerged": 271,
-  "direct": 76,
+  "retrievedAt": "2026-12-04T20:45:48.001Z",
+  "total": 105,
+  "authoredMerged": 277,
+  "direct": 80,
   "credited": 25,
   "repositories": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "repo": "openclaw/openclaw-windows-node",
-      "count": 9
+      "count": 10
     },
     {
       "repo": "Martian-Engineering/lossless-claw",
@@ -26,6 +26,10 @@
     {
       "repo": "openclaw/ocm",
       "count": 4
+    },
+    {
+      "repo": "hannesrudolph/openclaw-parakeet",
+      "count": 3
     },
     {
       "repo": "hindsightai/hindsight",
@@ -77,6 +81,34 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/2460",
+      "mergedAt": "2026-12-04T18:12:47Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "hannesrudolph/openclaw-parakeet",
+      "url": "https://github.com/hannesrudolph/openclaw-parakeet/pull/15",
+      "mergedAt": "2026-12-04T15:50:39Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "hannesrudolph/openclaw-parakeet",
+      "url": "https://github.com/hannesrudolph/openclaw-parakeet/pull/14",
+      "mergedAt": "2026-12-04T15:50:31Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "hannesrudolph/openclaw-parakeet",
+      "url": "https://github.com/hannesrudolph/openclaw-parakeet/pull/13",
+      "mergedAt": "2026-12-04T15:50:19Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/206083",
