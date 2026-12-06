@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-05T20:26:06.916Z",
-  "total": 108,
-  "authoredMerged": 279,
-  "direct": 82,
+  "retrievedAt": "2026-12-06T07:26:58.807Z",
+  "total": 109,
+  "authoredMerged": 280,
+  "direct": 83,
   "credited": 26,
   "repositories": [
     {
@@ -56,6 +56,10 @@
       "count": 1
     },
     {
+      "repo": "jundot/omlx",
+      "count": 1
+    },
+    {
       "repo": "Neywa-Labs/mlx-audio",
       "count": 1
     },
@@ -85,6 +89,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx/pull/6039",
+      "mergedAt": "2026-12-06T06:06:26Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/212571",
