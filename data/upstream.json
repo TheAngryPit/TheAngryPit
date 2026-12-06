@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-06T07:26:58.807Z",
-  "total": 109,
-  "authoredMerged": 280,
-  "direct": 83,
-  "credited": 26,
+  "retrievedAt": "2026-12-06T20:27:16.494Z",
+  "total": 111,
+  "authoredMerged": 281,
+  "direct": 84,
+  "credited": 27,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 62
+      "count": 64
     },
     {
       "repo": "openclaw/openclaw-windows-node",
@@ -89,6 +89,20 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/188791",
+      "mergedAt": "2026-12-06T18:05:46Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/213403",
+      "mergedAt": "2026-12-06T08:32:39Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
     {
       "repo": "jundot/omlx",
       "url": "https://github.com/jundot/omlx/pull/6039",
