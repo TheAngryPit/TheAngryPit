@@ -530,7 +530,7 @@ test('incomplete API search results cannot replace checked-in metrics', async ()
   }
 });
 
-test('refresh accepts the linked-tooltip calendar shape and sends GITHUB_TOKEN only to the REST API', async () => {
+test('refresh retries a temporary calendar failure and sends GITHUB_TOKEN only to the REST API', async () => {
   const dataDir = await mkdtemp(path.join(os.tmpdir(), 'career-profile-auth-scope-test-'));
   const html = annualCalendarHtml({ to: '2026-01-05' });
   const seen = [];
@@ -546,6 +546,9 @@ test('refresh accepts the linked-tooltip calendar shape and sends GITHUB_TOKEN o
         seen.push({ host: parsedUrl.hostname, authorization: options.headers.authorization });
         if (parsedUrl.hostname === 'github.com') {
           assert.equal(options.headers.authorization, undefined);
+          if (seen.filter(({ host }) => host === 'github.com').length === 1) {
+            return new Response('temporarily unavailable', { status: 503 });
+          }
           return new Response(html, { status: 200, headers: { 'content-type': 'text/html' } });
         }
         assert.equal(parsedUrl.hostname, 'api.github.com');
@@ -562,8 +565,8 @@ test('refresh accepts the linked-tooltip calendar shape and sends GITHUB_TOKEN o
     assert.equal(result.contributions.days.length, 368);
     assert.equal(result.contributions.to, '2026-01-05');
     assert.equal(result.metrics.metrics[0].count, 148);
-    assert.equal(seen.length, 4);
-    assert.equal(seen.filter(({ host }) => host === 'github.com').length, 1);
+    assert.equal(seen.length, 5);
+    assert.equal(seen.filter(({ host }) => host === 'github.com').length, 2);
     assert.equal(seen.filter(({ host }) => host === 'api.github.com').length, 3);
   } finally {
     await rm(dataDir, { recursive: true, force: true });

@@ -13,11 +13,18 @@ const API_SEARCH_URL = 'https://api.github.com/search/issues';
 const API_VERSION = '2022-11-28';
 
 async function fetchResponse(fetchImpl, url, { headers, timeoutMs }) {
-  const response = await fetchImpl(url, {
+  const request = () => fetchImpl(url, {
     headers,
     redirect: 'error',
     signal: AbortSignal.timeout(timeoutMs),
   });
+  let response = await request();
+  for (const delay of [500, 1500]) {
+    if (![502, 503, 504].includes(response.status)) break;
+    await response.body?.cancel();
+    await new Promise(resolve => setTimeout(resolve, delay));
+    response = await request();
+  }
   if (!response.ok) throw new Error(`GitHub returned HTTP ${response.status} for ${new URL(url).pathname}`);
   if (response.url) {
     const actualHost = new URL(response.url).hostname;
