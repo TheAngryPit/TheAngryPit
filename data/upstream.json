@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-10T14:25:24.968Z",
-  "total": 114,
-  "authoredMerged": 284,
-  "direct": 87,
+  "retrievedAt": "2026-12-11T09:12:58.372Z",
+  "total": 115,
+  "authoredMerged": 286,
+  "direct": 88,
   "credited": 27,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 64
+      "count": 65
     },
     {
       "repo": "openclaw/openclaw-windows-node",
@@ -93,6 +93,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/205964",
+      "mergedAt": "2026-12-10T16:32:29Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "DonnieFi/hamono",
       "url": "https://github.com/DonnieFi/hamono/pull/19",
