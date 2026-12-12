@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-11T09:12:58.372Z",
-  "total": 115,
-  "authoredMerged": 286,
-  "direct": 88,
+  "retrievedAt": "2026-12-12T05:50:24.431Z",
+  "total": 116,
+  "authoredMerged": 287,
+  "direct": 89,
   "credited": 27,
   "repositories": [
     {
@@ -24,12 +24,12 @@
       "count": 5
     },
     {
-      "repo": "openclaw/ocm",
+      "repo": "DonnieFi/hamono",
       "count": 4
     },
     {
-      "repo": "DonnieFi/hamono",
-      "count": 3
+      "repo": "openclaw/ocm",
+      "count": 4
     },
     {
       "repo": "hannesrudolph/openclaw-nvidia-voice",
@@ -93,6 +93,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "DonnieFi/hamono",
+      "url": "https://github.com/DonnieFi/hamono/pull/22",
+      "mergedAt": "2026-12-11T11:52:17Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/205964",
