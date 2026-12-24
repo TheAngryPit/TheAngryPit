@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-24T05:58:47.939Z",
-  "total": 118,
-  "authoredMerged": 409,
+  "retrievedAt": "2026-12-24T22:49:47.618Z",
+  "total": 119,
+  "authoredMerged": 417,
   "direct": 89,
-  "credited": 29,
+  "credited": 30,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
@@ -13,7 +13,7 @@
     },
     {
       "repo": "openclaw/openclaw-windows-node",
-      "count": 10
+      "count": 11
     },
     {
       "repo": "Martian-Engineering/lossless-claw",
@@ -93,6 +93,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw-windows-node",
+      "url": "https://github.com/openclaw/openclaw-windows-node/pull/2467",
+      "mergedAt": "2026-12-24T07:51:17Z",
+      "author": "roboclaw-bot",
+      "credit": "worked-on-by"
+    },
     {
       "repo": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw/pull/202667",
