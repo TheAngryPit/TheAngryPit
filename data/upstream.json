@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-27T13:08:54.411Z",
-  "total": 119,
-  "authoredMerged": 444,
-  "direct": 89,
+  "retrievedAt": "2026-12-27T22:13:00.175Z",
+  "total": 122,
+  "authoredMerged": 447,
+  "direct": 92,
   "credited": 30,
   "repositories": [
     {
@@ -33,6 +33,10 @@
     },
     {
       "repo": "hannesrudolph/openclaw-nvidia-voice",
+      "count": 3
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
       "count": 3
     },
     {
@@ -93,6 +97,27 @@
     }
   ],
   "prs": [
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/91",
+      "mergedAt": "2026-12-27T15:44:09Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/92",
+      "mergedAt": "2026-12-27T15:42:44Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/80",
+      "mergedAt": "2026-12-27T13:54:47Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "openclaw/openclaw-windows-node",
       "url": "https://github.com/openclaw/openclaw-windows-node/pull/2467",
