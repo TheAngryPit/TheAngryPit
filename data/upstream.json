@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-29T07:00:12.120Z",
-  "total": 122,
-  "authoredMerged": 450,
-  "direct": 92,
+  "retrievedAt": "2026-12-29T19:54:58.539Z",
+  "total": 124,
+  "authoredMerged": 455,
+  "direct": 94,
   "credited": 30,
   "repositories": [
     {
@@ -24,6 +24,10 @@
       "count": 5
     },
     {
+      "repo": "vincentkoc/blood-anything",
+      "count": 5
+    },
+    {
       "repo": "DonnieFi/hamono",
       "count": 4
     },
@@ -33,10 +37,6 @@
     },
     {
       "repo": "hannesrudolph/openclaw-nvidia-voice",
-      "count": 3
-    },
-    {
-      "repo": "vincentkoc/blood-anything",
       "count": 3
     },
     {
@@ -97,6 +97,20 @@
     }
   ],
   "prs": [
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/105",
+      "mergedAt": "2026-12-29T10:16:13Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/104",
+      "mergedAt": "2026-12-29T10:15:36Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "vincentkoc/blood-anything",
       "url": "https://github.com/vincentkoc/blood-anything/pull/91",
