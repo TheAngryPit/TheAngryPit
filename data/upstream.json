@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-30T14:16:13.593Z",
-  "total": 124,
-  "authoredMerged": 455,
-  "direct": 94,
+  "retrievedAt": "2026-12-30T23:35:51.154Z",
+  "total": 129,
+  "authoredMerged": 460,
+  "direct": 99,
   "credited": 30,
   "repositories": [
     {
@@ -21,6 +21,10 @@
     },
     {
       "repo": "nexu-io/open-design",
+      "count": 5
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
       "count": 5
     },
     {
@@ -97,6 +101,41 @@
     }
   ],
   "prs": [
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/28",
+      "mergedAt": "2026-12-30T20:56:41Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/27",
+      "mergedAt": "2026-12-30T16:03:05Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/26",
+      "mergedAt": "2026-12-30T16:03:00Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/25",
+      "mergedAt": "2026-12-30T14:57:35Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/24",
+      "mergedAt": "2026-12-30T14:57:28Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "vincentkoc/blood-anything",
       "url": "https://github.com/vincentkoc/blood-anything/pull/105",
