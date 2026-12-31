@@ -1,18 +1,22 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-30T23:35:51.154Z",
-  "total": 129,
-  "authoredMerged": 460,
-  "direct": 99,
+  "retrievedAt": "2026-12-31T06:12:29.858Z",
+  "total": 136,
+  "authoredMerged": 467,
+  "direct": 106,
   "credited": 30,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 67
+      "count": 68
     },
     {
       "repo": "openclaw/openclaw-windows-node",
+      "count": 11
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
       "count": 11
     },
     {
@@ -21,10 +25,6 @@
     },
     {
       "repo": "nexu-io/open-design",
-      "count": 5
-    },
-    {
-      "repo": "timsoret/deckard-ffmpeg",
       "count": 5
     },
     {
@@ -101,6 +101,55 @@
     }
   ],
   "prs": [
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/34",
+      "mergedAt": "2026-12-31T01:03:34Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/33",
+      "mergedAt": "2026-12-31T00:00:40Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/32",
+      "mergedAt": "2026-12-31T00:00:34Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/31",
+      "mergedAt": "2026-12-31T00:00:29Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/30",
+      "mergedAt": "2026-12-31T00:00:22Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/233378",
+      "mergedAt": "2026-12-31T00:00:18Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "timsoret/deckard-ffmpeg",
+      "url": "https://github.com/timsoret/deckard-ffmpeg/pull/29",
+      "mergedAt": "2026-12-31T00:00:17Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "timsoret/deckard-ffmpeg",
       "url": "https://github.com/timsoret/deckard-ffmpeg/pull/28",
