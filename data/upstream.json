@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-31T14:27:21.394Z",
-  "total": 139,
-  "authoredMerged": 472,
-  "direct": 109,
+  "retrievedAt": "2026-12-31T23:31:56.406Z",
+  "total": 140,
+  "authoredMerged": 477,
+  "direct": 110,
   "credited": 30,
   "repositories": [
     {
       "repo": "openclaw/openclaw",
-      "count": 68
+      "count": 69
     },
     {
       "repo": "openclaw/openclaw-windows-node",
@@ -101,6 +101,13 @@
     }
   ],
   "prs": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw/pull/237387",
+      "mergedAt": "2026-12-31T16:24:27Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "vincentkoc/blood-anything",
       "url": "https://github.com/vincentkoc/blood-anything/pull/108",
