@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "TheAngryPit",
-  "retrievedAt": "2026-12-31T06:12:29.858Z",
-  "total": 136,
-  "authoredMerged": 467,
-  "direct": 106,
+  "retrievedAt": "2026-12-31T14:27:21.394Z",
+  "total": 139,
+  "authoredMerged": 472,
+  "direct": 109,
   "credited": 30,
   "repositories": [
     {
@@ -20,15 +20,15 @@
       "count": 11
     },
     {
+      "repo": "vincentkoc/blood-anything",
+      "count": 8
+    },
+    {
       "repo": "Martian-Engineering/lossless-claw",
       "count": 6
     },
     {
       "repo": "nexu-io/open-design",
-      "count": 5
-    },
-    {
-      "repo": "vincentkoc/blood-anything",
       "count": 5
     },
     {
@@ -101,6 +101,27 @@
     }
   ],
   "prs": [
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/108",
+      "mergedAt": "2026-12-31T11:12:02Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/110",
+      "mergedAt": "2026-12-31T08:15:35Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
+    {
+      "repo": "vincentkoc/blood-anything",
+      "url": "https://github.com/vincentkoc/blood-anything/pull/109",
+      "mergedAt": "2026-12-31T07:52:42Z",
+      "author": "TheAngryPit",
+      "credit": "authored"
+    },
     {
       "repo": "timsoret/deckard-ffmpeg",
       "url": "https://github.com/timsoret/deckard-ffmpeg/pull/34",
